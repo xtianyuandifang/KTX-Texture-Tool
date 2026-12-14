@@ -1,3 +1,4 @@
+<div align="center">
 
 # KTX Texture Tool
 
@@ -14,6 +15,7 @@ Convert KTX to PNG, pack PNG back into KTX, cut individual sprites out of a pack
 
 [![Release](https://img.shields.io/badge/Release-v1.0-4B67B4?style=flat-square&logo=github&logoColor=white&labelColor=2B3245)](https://github.com/xtianyuandifang/KTX-Texture-Tool/releases/latest)
 [![QQ](https://img.shields.io/badge/QQ%20%E7%BE%A4-704334199-4B67B4?style=flat-square&logo=tencentqq&logoColor=white&labelColor=2B3245)](https://qun.qq.com/universal-share/share?ac=1&authKey=bo78GtR%2FHELBAQZZ4PTNsKNbKtg%2BVxTSBrJGYeTtzE1bepePtyQn2FXx%2B5SopCL7&busi_data=eyJncm91cENvZGUiOiI3MDQzMzQxOTkiLCJ0b2tlbiI6InNJKzl4RWhyWE4xRzVxdGJ5V2FhcGp3bjJHWC9sRlpzZkwvVW1xYktuUEN5a0Rnbm15VVFEWmxyQWZ4OVVwNmwiLCJ1aW4iOiIzNjAwNjU5NTI3In0%3D&data=drA5oacXDtFPZMMGouJQ3K4y159AJKMDMnBsbKl_u-AeEJpJJJtX32thmyZy8T92JEhEBDaUh9kIezkBn_l94A&svctype=4&tempid=h5_group_info)
+</div>
 
 ---
 
