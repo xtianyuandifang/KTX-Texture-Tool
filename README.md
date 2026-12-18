@@ -121,17 +121,6 @@ resource "ImageRegion" "IconName" {
 
 没匹配上任何配置的图标统一放进 `raw_ui/`，不会丢。
 
----
-
-## 安装
-
-Android 8.0 及以上。从 [Releases](https://github.com/xtianyuandifang/KTX-Texture-Tool/releases) 下载安装包。
-
-需要存储读写权限，用于读写你的纹理目录。
-
----
-
+Q群：704334199
 - 问题反馈：[Issues](https://github.com/xtianyuandifang/KTX-Texture-Tool/issues)
-- QQ 群：704334199
-
 ---
