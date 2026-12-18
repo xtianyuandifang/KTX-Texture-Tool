@@ -121,6 +121,7 @@ resource "ImageRegion" "IconName" {
 
 没匹配上任何配置的图标统一放进 `raw_ui/`，不会丢。
 
+问题反馈：[Issues](https://github.com/xtianyuandifang/KTX-Texture-Tool/issues)
 Q群：704334199
-- 问题反馈：[Issues](https://github.com/xtianyuandifang/KTX-Texture-Tool/issues)
+
 ---
