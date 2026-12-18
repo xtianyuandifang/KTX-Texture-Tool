@@ -8,12 +8,10 @@
 
 把 KTX 纹理转成 PNG、把 PNG 打回 KTX、从一整张图集里把一个个图标切出来、给切出来的图形换色或转黑白——这些原本要开一堆命令行工具才能做完的事，现在在手机上点几下就完事。
 
-![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=2B3245)
 ![License](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-AGPL--3.0-4B67B4?style=flat-square&labelColor=2B3245)
 [![Star](https://img.shields.io/github/stars/xtianyuandifang/KTX-Texture-Tool?style=flat-square&logo=github&logoColor=white&labelColor=2B3245&color=4B67B4)](https://github.com/xtianyuandifang/KTX-Texture-Tool)
-
 [![Release](https://img.shields.io/badge/Release-v1.0-4B67B4?style=flat-square&logo=github&logoColor=white&labelColor=2B3245)](https://github.com/xtianyuandifang/KTX-Texture-Tool/releases/latest)
-[![QQ](https://img.shields.io/badge/QQ%20%E7%BE%A4-704334199-4B67B4?style=flat-square&logo=tencentqq&logoColor=white&labelColor=2B3245)](https://qun.qq.com/universal-share/share?ac=1&authKey=bo78GtR%2FHELBAQZZ4PTNsKNbKtg%2BVxTSBrJGYeTtzE1bepePtyQn2FXx%2B5SopCL7&busi_data=eyJncm91cENvZGUiOiI3MDQzMzQxOTkiLCJ0b2tlbiI6InNJKzl4RWhyWE4xRzVxdGJ5V2FhcGp3bjJHWC9sRlpzZkwvVW1xYktuUEN5a0Rnbm15VVFEWmxyQWZ4OVVwNmwiLCJ1aW4iOiIzNjAwNjU5NTI3In0%3D&data=drA5oacXDtFPZMMGouJQ3K4y159AJKMDMnBsbKl_u-AeEJpJJJtX32thmyZy8T92JEhEBDaUh9kIezkBn_l94A&svctype=4&tempid=h5_group_info)
+
 
 </div>
 
